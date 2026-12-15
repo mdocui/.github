@@ -35,6 +35,10 @@ Revenue grew **12%**. Want to dig deeper?
 |---------|-------------|
 | [`@mdocui/core`](https://github.com/mdocui/mdocui/tree/main/packages/core) | Streaming parser, component registry, system prompt generator |
 | [`@mdocui/react`](https://github.com/mdocui/mdocui/tree/main/packages/react) | React renderer, 24 theme-neutral components, `useRenderer` hook |
+| [`@mdocui/web-components`](https://github.com/mdocui/mdocui/tree/main/packages/web-components) | `<mdoc-ui>` custom element for any framework, or none |
+| [`@mdocui/ai-sdk`](https://github.com/mdocui/mdocui/tree/main/packages/ai-sdk) | `<MdocMessage>` for AI SDK `useChat` messages |
+| [`@mdocui/ag-ui`](https://github.com/mdocui/mdocui/tree/main/packages/ag-ui) | Stream AG-UI agent runs into a renderer |
+| [`@mdocui/langchain`](https://github.com/mdocui/mdocui/tree/main/packages/langchain) | Stream LangChain and LangGraph output into a renderer |
 | [`@mdocui/cli`](https://github.com/mdocui/mdocui/tree/main/packages/cli) | Scaffold, generate system prompts, preview |
 
 #### Get started
@@ -56,4 +60,4 @@ Then invoke with `/mdocui` in any conversation.
 
 #### Links
 
-- [Documentation](https://mdocui.github.io) | [Live Demo](https://mdocui.vercel.app) | [Examples](https://github.com/mdocui/mdocui-examples) | [SKILL.md](https://github.com/mdocui/mdocui/blob/main/SKILL.md) | [llms.txt](https://mdocui.github.io/llms.txt)
+- [Documentation](https://mdocui.github.io) | [Live Demo](https://mdocui.vercel.app) | [Examples](https://github.com/mdocui/examples) | [SKILL.md](https://github.com/mdocui/mdocui/blob/main/SKILL.md) | [llms.txt](https://mdocui.github.io/llms.txt)
