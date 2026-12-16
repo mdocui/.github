@@ -26,7 +26,7 @@ The Q4 results show strong growth.
 
 Revenue grew **12%**. Want to dig deeper?
 
-{% button action="continue" label="Show by region" /%}
+{% button action="send" label="Show by region" /%}
 ```
 
 #### Packages
