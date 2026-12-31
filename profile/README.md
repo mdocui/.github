@@ -11,7 +11,7 @@
 
 Generative UI for LLMs using Markdoc `{% %}` tag syntax inline with markdown prose.
 
-LLMs write natural markdown **and** drop interactive components — charts, buttons, forms, tables — all in the same stream. No custom DSL, no JSON blocks, no JSX confusion.
+LLMs write natural markdown **and** add interactive components, such as charts, buttons, forms and tables, in the same stream. Both render as the reply arrives.
 
 Shimmer placeholders, Zod prop validation, `contextData` passthrough, error boundaries, and verbosity prompt modes — all built in.
 
@@ -66,4 +66,4 @@ Then invoke with `/mdocui` in any conversation.
 
 #### Links
 
-- [Documentation](https://mdocui.github.io) | [Live Demo](https://mdocui.dev) | [Examples](https://github.com/mdocui/examples) | [SKILL.md](https://github.com/mdocui/mdocui/blob/main/SKILL.md) | [llms.txt](https://mdocui.github.io/llms.txt)
+- [Documentation](https://mdocui.dev/docs) | [Live Demo](https://mdocui.dev) | [Examples](https://github.com/mdocui/examples) | [SKILL.md](https://github.com/mdocui/mdocui/blob/main/SKILL.md) | [llms.txt](https://mdocui.dev/llms.txt)
